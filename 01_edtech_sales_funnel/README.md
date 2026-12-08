@@ -3,7 +3,7 @@
 An end-to-end sales funnel and revenue analytics project on the `edtech_funnel_leads` dataset (10,000 lead records) combining **SQL** exploratory funnel analysis with an interactive **Power BI** dashboard to track lead volume, paid conversions, net revenue in INR (`₹`), channel efficiency, and course/batch performance.
 
 ## Dashboard Preview
-![EdTech Sales Funnel Dashboard](sales_funnel_dashboard_preview.jpg)
+![EdTech Sales Funnel Dashboard](sales_funnel_dashboard_preview.jpeg)
 
 ## Key Metrics & KPIs
 - **Total Leads:** 10K (`lead_id` count)
