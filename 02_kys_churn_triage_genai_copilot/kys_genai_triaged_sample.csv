@@ -1,0 +1,31 @@
+student_id,exam,engagement_bucket,risk_tier,fee_paid_inr,call_or_feedback_note,diagnosed_barrier,recommended_action,cm_escalation_needed,triage_priority,triage_source
+DEF-104448,Agniveer,Dropped Off,High,4499,College ya job schedule ke saath batch timings clash kar rahi hain.,Batch Timing / Fit,Course Switch / Batch Alignment,True,P0,rule_fallback
+DEF-103096,AFCAT,Dropped Off,High,2499,Daily routine break ho raha hai aur weekly study targets poore nahi ho pa rahe.,Consistency / Planner,Tracker 360 - Study Planner,False,P0,rule_fallback
+DEF-101414,AFCAT,Dropped Off,High,3499,College ya job schedule ke saath batch timings clash kar rahi hain.,Batch Timing / Fit,Course Switch / Batch Alignment,True,P0,rule_fallback
+DEF-101142,CGCAT (AC),Dropped Off,High,4499,"Backlog kaafi badh gaya hai, live classes ke saath pace match nahi ho pa raha.",Backlog,Prep Meter - Backlog Killer,False,P0,rule_fallback
+DEF-104729,AFCAT,Dropped Off,High,3499,"Backlog kaafi badh gaya hai, live classes ke saath pace match nahi ho pa raha.",Backlog,Prep Meter - Backlog Killer,False,P0,rule_fallback
+DEF-100893,Territorial Army,Dropped Off,High,5499,"Practice aur mock test ke doubts clear nahi ho pa rahe hain, stuck feel ho raha hai.",Doubt Solving,Saarthi Doubt Support,False,P0,rule_fallback
+DEF-103519,CDS,Dropped Off,High,4499,Exam strategy aur subject approach ko lekar guidance chahiye taaki restart kar sakoon.,Faculty / Content Fit,1:1 Mentorship & Academic Guidance,True,P0,rule_fallback
+DEF-101874,Territorial Army,Dropped Off,High,2499,Exam strategy aur subject approach ko lekar guidance chahiye taaki restart kar sakoon.,Faculty / Content Fit,1:1 Mentorship & Academic Guidance,True,P0,rule_fallback
+DEF-102373,CDS,Dropped Off,High,3499,"Practice aur mock test ke doubts clear nahi ho pa rahe hain, stuck feel ho raha hai.",Doubt Solving,Saarthi Doubt Support,False,P0,rule_fallback
+DEF-101402,NDA,Dropped Off,High,2499,Daily routine break ho raha hai aur weekly study targets poore nahi ho pa rahe.,Consistency / Planner,Tracker 360 - Study Planner,False,P0,rule_fallback
+DEF-102353,CDS,Dropped Off,High,3499,College ya job schedule ke saath batch timings clash kar rahi hain.,Batch Timing / Fit,Course Switch / Batch Alignment,True,P0,rule_fallback
+DEF-101646,AFCAT,Dropped Off,High,3499,Daily routine break ho raha hai aur weekly study targets poore nahi ho pa rahe.,Consistency / Planner,Tracker 360 - Study Planner,False,P0,rule_fallback
+DEF-104011,CAPF,Dropped Off,High,4499,"Backlog kaafi badh gaya hai, live classes ke saath pace match nahi ho pa raha.",Backlog,Prep Meter - Backlog Killer,False,P0,rule_fallback
+DEF-100964,NDA,Dropped Off,High,2499,"Backlog kaafi badh gaya hai, live classes ke saath pace match nahi ho pa raha.",Backlog,Prep Meter - Backlog Killer,False,P0,rule_fallback
+DEF-102660,NDA,Dropped Off,High,2499,Exam strategy aur subject approach ko lekar guidance chahiye taaki restart kar sakoon.,Faculty / Content Fit,1:1 Mentorship & Academic Guidance,True,P0,rule_fallback
+DEF-104106,Territorial Army,Dropped Off,High,4499,Daily routine break ho raha hai aur weekly study targets poore nahi ho pa rahe.,Consistency / Planner,Tracker 360 - Study Planner,False,P0,rule_fallback
+DEF-100627,CDS,Dropped Off,High,3499,"Backlog kaafi badh gaya hai, live classes ke saath pace match nahi ho pa raha.",Backlog,Prep Meter - Backlog Killer,False,P0,rule_fallback
+DEF-100897,CAPF,Dropped Off,High,4499,Daily routine break ho raha hai aur weekly study targets poore nahi ho pa rahe.,Consistency / Planner,Tracker 360 - Study Planner,False,P0,rule_fallback
+DEF-100677,Agniveer,Dropped Off,High,3499,"Backlog kaafi badh gaya hai, live classes ke saath pace match nahi ho pa raha.",Backlog,Prep Meter - Backlog Killer,False,P0,rule_fallback
+DEF-104207,AFCAT,Dropped Off,High,5499,"Backlog kaafi badh gaya hai, live classes ke saath pace match nahi ho pa raha.",Backlog,Prep Meter - Backlog Killer,False,P0,rule_fallback
+DEF-102654,CDS,Dropped Off,High,3499,College ya job schedule ke saath batch timings clash kar rahi hain.,Batch Timing / Fit,Course Switch / Batch Alignment,True,P0,rule_fallback
+DEF-101477,CAPF,Dropped Off,High,4499,"Backlog kaafi badh gaya hai, live classes ke saath pace match nahi ho pa raha.",Backlog,Prep Meter - Backlog Killer,False,P0,rule_fallback
+DEF-101572,CDS,Dropped Off,High,2499,"Backlog kaafi badh gaya hai, live classes ke saath pace match nahi ho pa raha.",Backlog,Prep Meter - Backlog Killer,False,P0,rule_fallback
+DEF-100347,CGCAT (AC),Dropped Off,High,2499,College ya job schedule ke saath batch timings clash kar rahi hain.,Batch Timing / Fit,Course Switch / Batch Alignment,True,P0,rule_fallback
+DEF-104306,NDA,Dropped Off,High,4499,"Backlog kaafi badh gaya hai, live classes ke saath pace match nahi ho pa raha.",Backlog,Prep Meter - Backlog Killer,False,P0,rule_fallback
+DEF-101836,AFCAT,Dropped Off,High,3499,College ya job schedule ke saath batch timings clash kar rahi hain.,Batch Timing / Fit,Course Switch / Batch Alignment,True,P0,rule_fallback
+DEF-102711,NDA,Dropped Off,High,5499,Daily routine break ho raha hai aur weekly study targets poore nahi ho pa rahe.,Consistency / Planner,Tracker 360 - Study Planner,False,P0,rule_fallback
+DEF-101858,Territorial Army,Dropped Off,High,3499,"Practice aur mock test ke doubts clear nahi ho pa rahe hain, stuck feel ho raha hai.",Doubt Solving,Saarthi Doubt Support,False,P0,rule_fallback
+DEF-102933,CAPF,Dropped Off,High,5499,Exam strategy aur subject approach ko lekar guidance chahiye taaki restart kar sakoon.,Faculty / Content Fit,1:1 Mentorship & Academic Guidance,True,P0,rule_fallback
+DEF-101408,CDS,Dropped Off,High,3499,College ya job schedule ke saath batch timings clash kar rahi hain.,Batch Timing / Fit,Course Switch / Batch Alignment,True,P0,rule_fallback
